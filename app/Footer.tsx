@@ -18,7 +18,7 @@ export default function Footer({
       )}
       <div className="flex justify-center gap-4">
         <a
-          href="https://github.com/maimunar"
+          href="https://github.com/compoddev"
           target="_blank"
           rel="noopener noreferrer"
           className="h-6 w-6 text-zinc-400 transition-colors hover:text-white"
