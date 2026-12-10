@@ -34,7 +34,7 @@ export default function Footer({
           <LinkedinSVG />
         </a>
         <a
-          href="https://x.com/Maimunar"
+          href="https://x.com/compoddev"
           target="_blank"
           rel="noopener noreferrer"
           className="h-6 w-6 text-zinc-400 transition-colors hover:text-white"
